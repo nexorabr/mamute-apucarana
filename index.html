@@ -1,0 +1,96 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Mamute Pães - Padaria e Confeitaria | Apucarana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cafe:#3a1f12;--sol:#f2b61c;--tel:#d9531e;--mata:#2f6b3a;--creme:#fff6e0;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+body{font:400 17px/1.6 Lora,serif;color:var(--cafe);background:var(--creme);padding-bottom:0}
+h1,h2,h3{font-family:"Alfa Slab One",serif;font-weight:400;line-height:1.1}
+.w{padding:72px var(--m);max-width:1160px;margin:auto}
+.bt{display:inline-block;background:var(--tel);color:#fff;font:600 16px Lora,serif;padding:14px 22px;text-decoration:none;border-radius:4px;border:2px solid var(--cafe);box-shadow:4px 4px 0 var(--cafe)}
+.bt.sol{background:var(--sol);color:var(--cafe)}
+nav{position:sticky;top:0;z-index:20;background:var(--cafe);color:var(--creme);display:flex;justify-content:space-between;align-items:center;padding:10px var(--m)}
+nav b{font:400 19px "Alfa Slab One";color:var(--sol)}
+nav .bt{padding:8px 14px;font-size:14px;box-shadow:none;border-color:var(--sol)}
+.hero{background:var(--sol)}
+.hero .ph{aspect-ratio:4/3;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px var(--m) 52px;max-width:640px}
+.hero h1{font-size:clamp(38px,11vw,66px);margin-bottom:16px}
+.hero p{font-size:19px;margin-bottom:24px}
+.hero .bs{display:flex;gap:14px;flex-wrap:wrap}
+.nota{background:var(--cafe);color:var(--creme);text-align:center;padding:30px var(--m)}
+.nota strong{font:400 52px "Alfa Slab One";color:var(--sol);display:block;line-height:1}
+h2{font-size:clamp(30px,8vw,46px);margin-bottom:12px}
+.sub{margin-bottom:32px;max-width:560px}
+.grid{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.card{background:#fff;border:2px solid var(--cafe);box-shadow:6px 6px 0 var(--tel)}
+.card .pic{aspect-ratio:4/3;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:20px}.cb h3{font-size:24px;margin-bottom:8px}.cb p{margin-bottom:16px}
+.frase{background:var(--mata);color:var(--creme);text-align:center;padding:90px var(--m)}
+.frase p{font:400 clamp(28px,7vw,48px)/1.2 "Alfa Slab One";max-width:760px;margin:auto}
+.oc{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.oc div{border-top:4px solid var(--tel);padding-top:14px}.oc h3{font-size:22px;margin-bottom:6px}
+.casa{background:var(--cafe);color:var(--creme)}
+.casa .pic{margin-bottom:28px;aspect-ratio:16/10;overflow:hidden;border:2px solid var(--sol)}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa h2{color:var(--sol)}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover}
+.dep{background:var(--sol)}
+blockquote{background:var(--creme);border:2px solid var(--cafe);padding:24px;margin-bottom:20px}
+blockquote p{font-style:italic;font-size:19px;margin-bottom:12px}blockquote footer{font-size:14px;font-weight:600}
+form{background:#fff;border:2px solid var(--cafe);box-shadow:6px 6px 0 var(--mata);padding:24px;max-width:640px}
+fieldset{border:0;padding:0;margin-bottom:16px;min-width:0}legend{font:400 22px "Alfa Slab One";margin-bottom:10px}
+fieldset label{display:block;padding:12px 14px;border:2px solid var(--cafe);margin-bottom:8px;cursor:pointer}
+fieldset input{margin-right:10px;accent-color:var(--tel)}
+label:has(input[type=checkbox]:checked){background:var(--cafe);color:var(--creme)}
+label:has(:focus-visible){outline:3px solid var(--tel)}
+form>label{display:block;margin-bottom:6px;font-weight:600}
+form input[type=text]{width:100%;padding:12px;border:2px solid var(--cafe);font:inherit;margin-bottom:16px}
+[data-msg]{background:var(--creme);padding:12px;margin-bottom:16px;font-size:15px}
+details{border-bottom:2px solid var(--cafe);padding:16px 0}summary{font:400 20px "Alfa Slab One";cursor:pointer}details p{margin-top:10px}
+.hor{background:var(--tel);color:#fff}.hor a{color:#fff}
+.hor ul{list-style:none;padding:0;margin:20px 0;max-width:420px}.hor li{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.5);padding:8px 0}
+footer.rd{background:var(--cafe);color:var(--creme);text-align:center;padding:28px var(--m) 110px;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:800px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:620px}.hero .ph{order:2;aspect-ratio:auto}.hero .tx{align-self:center;padding:60px 48px;max-width:none}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .card:last-child{grid-column:1/-1}.oc{grid-template-columns:repeat(3,minmax(0,1fr))}.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.fixo{display:none}}
+</style></head><body>
+<nav><b>Mamute Pães</b><a data-btn data-botao-topo class="bt" href="https://wa.me/5543999148728?text=Oi%2C%20Mamute%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+<header class="hero"><div class="ph"><img src="img/bolo.jpg" alt="Bolo com chantilly, morango e calda"></div>
+<div class="tx"><h1 data-abre="0">Pão, bolo e doce de padaria de verdade</h1><p data-abre="1">Padaria e confeitaria em Apucarana. Bolo para o parabéns, sonho para o café e docinho para a festa.</p>
+<div class="bs" data-cta-topo data-abre="2"><a data-btn class="bt" href="#pedido">Monte seu pedido</a><a data-btn class="bt sol" href="#vitrine">Ver a vitrine</a></div></div></header>
+<section class="nota"><strong>4,4</strong>nota no Google, com 182 avaliações</section>
+<section class="w" id="vitrine"><h2>Da vitrine para a sua mesa</h2><p class="sub">Escolha o que quer e peça direto no WhatsApp. Os valores a gente passa na conversa.</p><div class="grid"><article class="card" data-entra="sobe"><div class="pic"><img src="img/bolo.jpg" alt="Bolo com chantilly, morango e calda" loading="lazy"></div><div class="cb"><h3>Bolo com chantilly, morango e calda</h3><p>Para o aniversário em casa e o domingo de visita. Chantilly por cima e calda escorrendo.</p><a data-btn class="bt" href="https://wa.me/5543999148728?text=Oi%2C%20Mamute%21%20Vim%20pelo%20site%20e%20quero%20encomendar%20um%20bolo%20com%20chantilly%2C%20morango%20e%20calda.%20Para%20quando%20consigo%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/sonho.jpg" alt="Sonhos com açúcar" loading="lazy"></div><div class="cb"><h3>Sonhos com açúcar</h3><p>Para o café da tarde que não pode faltar nada. Fofinhos, passados no açúcar.</p><a data-btn class="bt" href="https://wa.me/5543999148728?text=Oi%2C%20Mamute%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20sonhos%20com%20a%C3%A7%C3%BAcar.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/brig.jpg" alt="Docinhos de festa" loading="lazy"></div><div class="cb"><h3>Docinhos de festa</h3><p>Para a mesa do parabéns: brigadeiro, beijinho e cajuzinho em forminha.</p><a data-btn class="bt" href="https://wa.me/5543999148728?text=Oi%2C%20Mamute%21%20Vim%20pelo%20site%20e%20quero%20docinhos%20de%20festa.%20Quantos%20consigo%20pedir%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/bisc1.jpg" alt="Biscoitos e bolachas" loading="lazy"></div><div class="cb"><h3>Biscoitos e bolachas</h3><p>Para levar um saquinho e ter o que servir com o café.</p><a data-btn class="bt" href="https://wa.me/5543999148728?text=Oi%2C%20Mamute%21%20Vim%20pelo%20site%20e%20quero%20biscoitos%20e%20bolachas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/paes.jpg" alt="Pães doces da vitrine" loading="lazy"></div><div class="cb"><h3>Pães doces da vitrine</h3><p>Para a primeira fornada do dia, ainda na vitrine quando você chega.</p><a data-btn class="bt" href="https://wa.me/5543999148728?text=Oi%2C%20Mamute%21%20Vim%20pelo%20site%20e%20quero%20p%C3%A3es%20doces.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></section>
+<section class="frase"><p data-palavras>Todo dia tem pão, bolo e doce saindo para a mesa de alguém.</p></section>
+<section class="w"><h2>Para cada ocasião</h2><p class="sub">Um jeito fácil de lembrar do que pedir.</p><div class="oc">
+<div><h3>Aniversário</h3><p>Bolo com chantilly e morango e uma bandeja de docinhos para a mesa.</p></div>
+<div><h3>Café da tarde</h3><p>Sonhos, pães doces e biscoitos para quando chega visita.</p></div>
+<div><h3>Domingo em família</h3><p>A padaria abre domingo de manhã, das 7h ao meio-dia.</p></div></div></section>
+<section class="casa"><div class="w"><div class="pic" data-entra="foto"><img src="img/fachada.jpg" alt="Fachada da Mamute Pães na Av. Mato Grosso" loading="lazy"></div><h2>A casa</h2><p>A Mamute Pães fica na Av. Mato Grosso, 1404, no Jardim Ponta Grossa, em Apucarana. É só chegar e escolher na vitrine, ou chamar no WhatsApp antes.</p></div></section>
+<section class="w"><h2>Um pouco da vitrine</h2><p class="sub">Doces, biscoitos e fritos do balcão.</p><div class="gal"><img src="img/doce1.jpg" alt="Mamute Pães" loading="lazy"><img src="img/coco.jpg" alt="Mamute Pães" loading="lazy"><img src="img/polvilho.jpg" alt="Mamute Pães" loading="lazy"><img src="img/bisc2.jpg" alt="Mamute Pães" loading="lazy"><img src="img/morango.jpg" alt="Mamute Pães" loading="lazy"><img src="img/doce2.jpg" alt="Mamute Pães" loading="lazy"><img src="img/sonho.jpg" alt="Mamute Pães" loading="lazy"><img src="img/brig.jpg" alt="Mamute Pães" loading="lazy"></div></section>
+<section class="dep"><div class="w"><h2>Quem deu 5 estrelas</h2><p class="sub">Avaliações de clientes no Google.</p><blockquote><p>“Pão caseiro grande de verdade. É armazenado em armário, o que garante a higiene<br>Se você gosta de pão caseiro que cresce é nessa padaria e saboroso”</p><footer>Fábio G. · 5 estrelas no Google</footer></blockquote><blockquote><p>“O atendimento é excelente, lugar de fácil acesso, completa na área de padaria e conveniência.”</p><footer>João V. · 5 estrelas no Google</footer></blockquote><blockquote><p>“Amo essa Padaria vou lá desde os meus 6 anos... Recomendo”</p><footer>Juarez · 5 estrelas no Google</footer></blockquote></div></section>
+<section class="w" id="pedido"><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer e a mensagem sai pronta no WhatsApp.</p>
+<form data-pedido="5543999148728" data-oi="Oi, Mamute! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="bolo com chantilly e morango" checked>Bolo com chantilly e morango</label><label><input type="checkbox" value="sonhos">Sonhos</label><label><input type="checkbox" value="pães doces">Pães doces</label><label><input type="checkbox" value="docinhos de festa">Docinhos de festa</label><label><input type="checkbox" value="biscoitos">Biscoitos</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Mamute! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5543999148728" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="w" style="padding-top:0"><h2>Dúvidas</h2><div style="margin-top:20px">
+<details><summary>Como faço o pedido?</summary><p>Marque os itens acima e envie no WhatsApp, ou chame direto no (43) 99914-8728.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o que você escolher.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abre?</summary><p>De segunda a sábado das 6h às 20h, e domingo das 7h ao meio-dia.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá sim: Av. Mato Grosso, 1404, Jardim Ponta Grossa, Apucarana.</p></details></div></section>
+<section class="hor"><div class="w"><h2>Horário e endereço</h2><ul><li><span>Segunda a sábado</span><span>6h às 20h</span></li><li><span>Domingo</span><span>7h às 12h</span></li></ul><p>Av. Mato Grosso, 1404, Jardim Ponta Grossa, Apucarana - PR<br>WhatsApp (43) 99914-8728</p><p style="margin-top:20px"><a data-btn class="bt sol" href="https://wa.me/5543999148728" target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div></section>
+<footer class="rd">Mamute Pães - Padaria e Confeitaria · Apucarana</footer>
+<a data-btn class="bt fixo" id="fx" href="https://wa.me/5543999148728?text=Oi%2C%20Mamute%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener("scroll",()=>document.getElementById("fx").classList.toggle("on",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
